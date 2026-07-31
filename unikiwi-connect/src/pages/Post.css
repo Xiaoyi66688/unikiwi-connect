@@ -1,0 +1,418 @@
+/* Post.css */
+/* 帖子详情页样式 / Post detail page styles */
+
+.post-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.post-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.post-content h1 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 0.5rem;
+}
+
+.post-meta {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  color: #7f8c8d;
+  font-size: 0.9rem;
+}
+
+.post-body {
+  line-height: 1.6;
+  color: #34495e;
+}
+
+.post-body p {
+  margin-bottom: 1rem;
+}
+
+.comments-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.comments-section h3 {
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 0.5rem;
+}
+
+.add-comment {
+  margin-bottom: 2rem;
+}
+
+.add-comment textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  resize: vertical;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.add-comment textarea:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.comment-button {
+  background-color: #3498db;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background-color 0.3s;
+}
+
+.comment-button:hover {
+  background-color: #2980b9;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.comment {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+}
+
+.comment strong {
+  color: #2c3e50;
+  margin-right: 1rem;
+}
+
+.comment-date {
+  color: #95a5a6;
+  font-size: 0.8rem;
+}
+
+.comment p {
+  margin: 0.5rem 0 0 0;
+  color: #34495e;
+}
+
+/* Week 7: 新增样式 - 加载和错误状态 / New styles - Loading and error states */
+.loading-message, .error-message {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #86868b;
+  font-size: 1.1rem;
+}
+
+.error-message {
+  color: #ff3b30;
+}
+
+.back-home-btn, .back-btn, .login-btn {
+  background-color: #ff3b30;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.back-home-btn:hover, .back-btn:hover, .login-btn:hover {
+  background-color: #d70015;
+}
+
+.post-header {
+  margin-bottom: 2rem;
+}
+
+.back-btn {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.post-tags {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.post-category {
+  background: #f5f5f7;
+  color: #86868b;
+  padding: 0.3rem 0.8rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.emotion-tag {
+  font-size: 0.9rem;
+}
+
+.post-title {
+  color: #1d1d1f;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.post-stats {
+  display: flex;
+  gap: 1.5rem;
+  margin: 1rem 0;
+  padding: 1rem 0;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+  color: #86868b;
+}
+
+.comment-notice {
+  background-color: #f5f5f7;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #86868b;
+}
+
+.login-prompt {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f5f5f7;
+  border-radius: 8px;
+  color: #86868b;
+}
+
+.comment-submit-btn {
+  background-color: #ff3b30;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 1rem;
+}
+
+.comment-submit-btn:hover:not(:disabled) {
+  background-color: #d70015;
+}
+
+.comment-submit-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Week 8: 点赞按钮样式 / Like button styles */
+.post-actions {
+  margin: 1.5rem 0;
+  padding: 1rem 0;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.like-btn {
+  padding: 0.75rem 1.5rem;
+  background: #ffffff;
+  color: #ff3b30;
+  border: 2px solid #ff3b30;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.like-btn:hover:not(:disabled) {
+  background: #ff3b30;
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 59, 48, 0.2);
+}
+
+.like-btn.liked {
+  background: #ff3b30;
+  color: white;
+}
+
+.like-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Week 8: 评论列表样式 / Comments list styles */
+.comments-list {
+  margin-top: 2rem;
+}
+
+.comment-item {
+  background: #f8f8f8;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #ff3b30;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  position: relative;
+}
+
+.comment-author {
+  font-weight: 600;
+  color: #ff3b30;
+  font-size: 0.9rem;
+}
+
+.comment-time {
+  color: #86868b;
+  font-size: 0.8rem;
+}
+
+.comment-content {
+  color: #1d1d1f;
+  line-height: 1.5;
+}
+
+.comment-content p {
+  margin: 0;
+}
+
+.no-comments-message {
+  text-align: center;
+  padding: 2rem;
+  color: #86868b;
+  font-style: italic;
+}
+
+/* Week 8: 评论编辑功能样式 / Comment editing styles */
+.comment-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.comment-edit-btn,
+.comment-save-btn,
+.comment-cancel-btn {
+  padding: 0.25rem 0.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.comment-edit-btn {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.comment-edit-btn:hover {
+  background: #e0e0e0;
+}
+
+.comment-save-btn {
+  background: #ff3b30;
+  color: white;
+}
+
+.comment-save-btn:hover:not(:disabled) {
+  background: #d70015;
+}
+
+.comment-cancel-btn {
+  background: #86868b;
+  color: white;
+}
+
+.comment-cancel-btn:hover:not(:disabled) {
+  background: #666;
+}
+
+.comment-save-btn:disabled,
+.comment-cancel-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.comment-delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.comment-delete-btn:hover:not(:disabled) {
+  background: #c0392b;
+}
+
+.comment-edit-textarea {
+  width: 100%;
+  min-height: 60px;
+  padding: 0.5rem;
+  border: 2px solid #ff3b30;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  resize: vertical;
+  background: #fff;
+}
+
+.comment-edit-textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 59, 48, 0.1);
+}
+
+.comment-edit-textarea:disabled {
+  background: #f5f5f5;
+  cursor: not-allowed;
+}
+
+/* 响应式设计 / Responsive design */
+@media (max-width: 768px) {
+  .comment-actions {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .comment-edit-btn,
+  .comment-save-btn,
+  .comment-cancel-btn,
+  .comment-delete-btn {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.4rem;
+  }
+} 

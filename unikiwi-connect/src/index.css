@@ -1,0 +1,51 @@
+/* Week 7: Apple Music红白简约风格全局样式 / Apple Music red-white minimalist global styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+  line-height: 1.6;
+}
+
+/* 全局链接样式 / Global link styles */
+a {
+  color: #ff3b30;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #d70015;
+}
+
+/* 全局按钮基础样式 / Global button base styles */
+button {
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+/* 滚动条样式优化 / Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d2d2d7;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #86868b;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

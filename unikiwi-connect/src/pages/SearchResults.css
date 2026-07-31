@@ -1,0 +1,345 @@
+/* SearchResults.css - 搜索结果页面样式 / Search results page styles */
+
+.search-results-container {
+  min-height: 100vh;
+  background-color: #f5f5f7;
+  padding: 2rem 0;
+}
+
+/* 搜索结果头部 / Search results header */
+.search-header {
+  background: #ffffff;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.search-info h1 {
+  color: #1d1d1f;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.search-query {
+  color: #86868b;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.search-query strong {
+  color: #ff3b30;
+  font-weight: 600;
+}
+
+.search-category {
+  color: #007aff;
+  font-weight: 500;
+}
+
+.results-count {
+  color: #1d1d1f;
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.search-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.back-button {
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+  border: 2px solid #e5e5e7;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.back-button:hover {
+  border-color: #ff3b30;
+  color: #ff3b30;
+}
+
+/* 搜索结果内容区域 / Search results content area */
+.search-results {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.results-section {
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  color: #1d1d1f;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #ff3b30;
+  display: inline-block;
+}
+
+/* 帖子网格布局 / Posts grid layout */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* 搜索结果帖子卡片样式 / Search result post card styles */
+.search-post-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+  transition: all 0.2s ease;
+}
+
+.search-post-card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.post-category {
+  background-color: #007aff;
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.emotion-tag {
+  font-size: 0.8rem;
+  color: #86868b;
+  text-transform: capitalize;
+}
+
+.post-title {
+  margin-bottom: 1rem;
+}
+
+.post-title a {
+  color: #1d1d1f;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  transition: color 0.2s ease;
+}
+
+.post-title a:hover {
+  color: #ff3b30;
+}
+
+.post-preview {
+  color: #86868b;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+/* 高亮搜索关键词 / Highlight search keywords */
+.highlight {
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 0.1rem 0.2rem;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+/* 帖子底部信息 / Post footer info */
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+  font-size: 0.8rem;
+  color: #86868b;
+}
+
+.post-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.post-author {
+  font-weight: 500;
+}
+
+.post-stats {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.like-count, .view-count, .comment-count {
+  color: #86868b;
+  white-space: nowrap;
+}
+
+/* 加载和错误状态 / Loading and error states */
+.loading-message, .error-message {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+.loading-message p {
+  color: #86868b;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.error-message p {
+  color: #ff3b30;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.retry-btn {
+  background-color: #ff3b30;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.retry-btn:hover {
+  background-color: #d70015;
+}
+
+/* 无结果状态 / No results state */
+.no-results {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+.no-results h2 {
+  color: #1d1d1f;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.no-results p {
+  color: #86868b;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.search-suggestions {
+  text-align: left;
+  background-color: #f5f5f7;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 2rem;
+}
+
+.search-suggestions p {
+  color: #1d1d1f;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+.search-suggestions ul {
+  color: #86868b;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.search-suggestions li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+/* 响应式设计 / Responsive design */
+@media (max-width: 768px) {
+  .search-results-container {
+    padding: 1rem 0;
+  }
+  
+  .search-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.5rem;
+  }
+  
+  .search-info h1 {
+    font-size: 2rem;
+  }
+  
+  .search-query, .results-count {
+    font-size: 1rem;
+  }
+  
+  .search-results {
+    padding: 0 1rem;
+  }
+  
+  .posts-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .search-post-card {
+    padding: 1.2rem;
+  }
+  
+  .post-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+  
+  .post-stats {
+    gap: 0.8rem;
+  }
+  
+  .section-title {
+    font-size: 1.3rem;
+  }
+  
+  .no-results {
+    padding: 3rem 1.5rem;
+  }
+  
+  .no-results h2 {
+    font-size: 1.5rem;
+  }
+}

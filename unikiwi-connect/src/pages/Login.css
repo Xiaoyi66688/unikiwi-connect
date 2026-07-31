@@ -1,0 +1,177 @@
+/* Login.css - Apple Music红白简约风格 / Login page styles - Apple Music red-white minimalist style */
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 100px);
+  padding: 20px;
+  background-color: #f5f5f7;
+}
+
+.login-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  border: 1px solid #f0f0f0;
+}
+
+.login-card h2 {
+  color: #1d1d1f;
+  margin-bottom: 10px;
+  font-size: 1.8em;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+/* 副标题样式 / Subtitle styles */
+.login-subtitle {
+  color: #86868b;
+  font-size: 1em;
+  margin-bottom: 30px;
+  font-weight: 400;
+}
+
+.login-form {
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #1d1d1f;
+  font-weight: 500;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d2d2d7;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  background-color: #ffffff;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ff3b30;
+  box-shadow: 0 0 0 3px rgba(255, 59, 48, 0.1);
+}
+
+.login-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff3b30;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.login-button:hover {
+  background-color: #d70015;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(255, 59, 48, 0.25);
+}
+
+.register-link {
+  text-align: center;
+  color: #666;
+  margin: 0;
+}
+
+.register-link a {
+  color: #ff3b30;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* Week 7: 消息显示样式 / Message display styles */
+.message {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  text-align: center;
+  animation: slideIn 0.3s ease-out;
+}
+
+.message.success {
+  background-color: #f0fff4;
+  color: #006400;
+  border: 1px solid #90ee90;
+}
+
+.message.error {
+  background-color: #fff5f5;
+  color: #d70015;
+  border: 1px solid #ffcccb;
+}
+
+.message.info {
+  background-color: #f5f5f7;
+  color: #86868b;
+  border: 1px solid #d2d2d7;
+}
+
+/* 消息动画 / Message animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 加载状态样式 / Loading state styles */
+.login-button:disabled {
+  background: #d2d2d7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.login-button:disabled:hover {
+  background: #d2d2d7;
+}
+
+.form-group input:disabled {
+  background-color: #f8f9fa;
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+/* 响应式设计 / Responsive design */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+  
+  .login-card h2 {
+    font-size: 1.5em;
+  }
+  
+  .message {
+    font-size: 0.9em;
+    padding: 10px 12px;
+  }
+} 

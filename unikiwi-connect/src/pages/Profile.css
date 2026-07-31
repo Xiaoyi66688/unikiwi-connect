@@ -1,0 +1,685 @@
+/*
+==============================================
+                   Week 8
+              第八周项目内容
+==============================================
+Profile Page Styles - 个人主页样式
+Apple Music inspired red and white minimalist design
+苹果音乐风格的红白简约设计
+==============================================
+*/
+
+.profile-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background: #ffffff;
+  min-height: calc(100vh - 80px);
+}
+
+/* 个人信息卡片 / Profile card */
+.profile-card {
+  background: #ffffff;
+  border: 1px solid #f0f0f0;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #ff3b30, #ff6b6b);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-name {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin: 0 0 0.5rem 0;
+}
+
+.profile-email {
+  color: #86868b;
+  font-size: 1rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.profile-university {
+  color: #ff3b30;
+  font-size: 0.9rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* 统计信息 / Stats */
+.profile-stats {
+  display: flex;
+  gap: 2rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 2rem;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.stat-number {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ff3b30;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #86868b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* 操作按钮 / Actions */
+.profile-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.logout-btn {
+  padding: 0.75rem 1.5rem;
+  background: #ff3b30;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #d70015;
+  transform: translateY(-1px);
+}
+
+/* 用户帖子区域 / User posts section */
+.user-posts-section {
+  background: #ffffff;
+}
+
+.user-posts-section h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1d1d1f;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #ff3b30;
+  display: inline-block;
+}
+
+/* 帖子网格 / Posts grid */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.post-card {
+  background: #ffffff;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.post-card:hover {
+  border-color: #ff3b30;
+  box-shadow: 0 4px 20px rgba(255, 59, 48, 0.1);
+  transform: translateY(-2px);
+}
+
+.post-header {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.post-category, .emotion-tag {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.post-category {
+  background: #ff3b30;
+  color: white;
+}
+
+.emotion-tag {
+  background: #f0f0f0;
+  color: #86868b;
+}
+
+.post-title {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.post-title a {
+  color: #1d1d1f;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.post-title a:hover {
+  color: #ff3b30;
+}
+
+.post-preview {
+  color: #86868b;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0 0 1rem 0;
+}
+
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.post-meta {
+  color: #86868b;
+  font-size: 0.8rem;
+}
+
+.post-stats {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.8rem;
+  color: #86868b;
+}
+
+/* 消息状态 / Message states */
+.loading-message, .error-message, .no-posts-message {
+  text-align: center;
+  padding: 3rem 1rem;
+  border-radius: 12px;
+  background: #f8f8f8;
+}
+
+.loading-message p, .error-message p, .no-posts-message p {
+  font-size: 1.1rem;
+  margin: 0 0 1rem 0;
+}
+
+.error-message {
+  background: #ffeaea;
+  color: #d70015;
+}
+
+.create-post-btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: #ff3b30;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.create-post-btn:hover {
+  background: #d70015;
+  transform: translateY(-1px);
+}
+
+/* 响应式设计 / Responsive design */
+@media (max-width: 768px) {
+  .profile-container {
+    padding: 1rem;
+  }
+  
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .profile-avatar {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+  
+  .posts-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .post-footer {
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+  
+  .profile-stats {
+    justify-content: center;
+  }
+}
+
+/* Week 8: 编辑功能样式 / Edit functionality styles */
+.profile-about {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: #f8f8f8;
+  border-radius: 12px;
+  border-left: 4px solid #ff3b30;
+}
+
+.profile-about p {
+  margin: 0;
+  color: #1d1d1f;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.profile-edit-form {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  background: #f8f8f8;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+}
+
+.profile-edit-form .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.profile-edit-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #1d1d1f;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.profile-edit-form input,
+.profile-edit-form textarea,
+.profile-edit-form select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.profile-edit-form input:focus,
+.profile-edit-form textarea:focus,
+.profile-edit-form select:focus {
+  outline: none;
+  border-color: #ff3b30;
+  box-shadow: 0 0 0 3px rgba(255, 59, 48, 0.1);
+}
+
+.profile-edit-form input:disabled,
+.profile-edit-form textarea:disabled,
+.profile-edit-form select:disabled {
+  background: #f5f5f5;
+  color: #86868b;
+  cursor: not-allowed;
+}
+
+.char-count {
+  display: block;
+  text-align: right;
+  margin-top: 0.25rem;
+  color: #86868b;
+  font-size: 0.8rem;
+}
+
+.edit-message {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.edit-message.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.edit-message.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.edit-message.info {
+  background: #d1ecf1;
+  color: #0c5460;
+  border: 1px solid #bee5eb;
+}
+
+.edit-profile-btn {
+  background: #ff3b30;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-right: 1rem;
+}
+
+.edit-profile-btn:hover {
+  background: #d70015;
+  transform: translateY(-1px);
+}
+
+.save-btn {
+  background: #34c759;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-right: 1rem;
+}
+
+.save-btn:hover:not(:disabled) {
+  background: #28a745;
+  transform: translateY(-1px);
+}
+
+.save-btn:disabled {
+  background: #86868b;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cancel-btn {
+  background: #86868b;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cancel-btn:hover:not(:disabled) {
+  background: #666;
+  transform: translateY(-1px);
+}
+
+.cancel-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Week 8: 可点击统计项样式 / Clickable stats styles */
+.stat-item.clickable {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 12px;
+}
+
+.stat-item.clickable:hover {
+  background: rgba(255, 59, 48, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 59, 48, 0.2);
+}
+
+.stat-item.clickable.active {
+  background: rgba(255, 59, 48, 0.15);
+  border: 2px solid #ff3b30;
+  transform: translateY(-1px);
+}
+
+/* Week 8: 标签页内容区域样式 / Tab content area styles */
+.user-activity-section {
+  background: #ffffff;
+  border: 1px solid #f0f0f0;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.user-activity-section h2 {
+  color: #1d1d1f;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Week 8: 点赞帖子特殊样式 / Liked posts special styles */
+.post-card.liked-post {
+  border-left: 4px solid #ff3b30;
+}
+
+.liked-time {
+  background: rgba(255, 59, 48, 0.1);
+  color: #ff3b30;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Week 8: 评论卡片样式 / Comment card styles */
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.comment-card {
+  background: #f8f8f8;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s ease;
+}
+
+.comment-card:hover {
+  background: #f0f0f0;
+  transform: translateY(-1px);
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.comment-time {
+  color: #86868b;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.comment-post-link {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.comment-post-title {
+  color: #ff3b30;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: right;
+}
+
+.comment-post-category {
+  background: #ff3b30;
+  color: white;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.comment-content {
+  color: #1d1d1f;
+  line-height: 1.6;
+}
+
+.comment-content p {
+  margin: 0;
+}
+
+/* Week 8: 收到的评论特殊样式 / Received comments special styles */
+.comment-card.received-comment {
+  border-left: 4px solid #34c759;
+  background: #f0fff4;
+}
+
+.comment-author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.comment-author-name {
+  font-weight: 600;
+  color: #34c759;
+  font-size: 0.9rem;
+}
+
+.comment-author-name.own-author {
+  color: #ff3b30;
+  font-style: italic;
+}
+
+/* Week 8: 自己的评论特殊样式 / Own comments special styles */
+.comment-card.own-comment {
+  border-left: 4px solid #ff3b30;
+  background: #fff5f5;
+}
+
+.comment-card.own-comment:hover {
+  background: #ffebeb;
+}
+
+/* Week 8: 无内容消息样式 / No content message styles */
+.no-content-message {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: #86868b;
+}
+
+.no-content-message p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.create-post-btn,
+.browse-posts-btn {
+  display: inline-block;
+  background: #ff3b30;
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.create-post-btn:hover,
+.browse-posts-btn:hover {
+  background: #d70015;
+  transform: translateY(-1px);
+  color: white;
+  text-decoration: none;
+}
+
+/* Week 8: 移动端编辑功能响应式 / Mobile responsive for edit functionality */
+@media (max-width: 768px) {
+  .profile-actions {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .edit-profile-btn,
+  .save-btn,
+  .cancel-btn {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .profile-edit-form {
+    padding: 1rem;
+  }
+
+  .user-activity-section {
+    padding: 1rem;
+    margin-top: 1rem;
+  }
+
+  .comment-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .comment-post-link {
+    align-items: flex-start;
+  }
+
+  .comment-post-title {
+    text-align: left;
+  }
+
+  .stat-item.clickable:hover {
+    transform: none;
+  }
+}

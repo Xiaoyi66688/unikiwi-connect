@@ -1,0 +1,207 @@
+/* NavBar.css */
+/* 导航栏样式 - Apple Music红白简约风格 / Navigation bar styles - Apple Music red-white minimalist style */
+
+.navbar {
+  background-color: #ffffff;
+  padding: 1rem 0;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.05);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  color: #ff3b30;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.navbar-logo:hover {
+  color: #d70015;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar-link {
+  color: #1d1d1f;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+  font-weight: 400;
+  font-size: 0.95rem;
+}
+
+.navbar-link:hover {
+  background-color: #f5f5f7;
+  color: #ff3b30;
+}
+
+/* Week 7 更新：Create Post 按钮 - Apple Music风格 */
+/* Week 7 Update: Create Post button - Apple Music style */
+.create-post-btn {
+  background-color: #ff3b30;
+  border: none;
+  font-weight: 500;
+  border-radius: 20px;
+  padding: 0.6rem 1.2rem;
+  transition: all 0.2s ease;
+  color: #ffffff !important;
+}
+
+.create-post-btn:hover {
+  background-color: #d70015;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(255, 59, 48, 0.25);
+  color: #ffffff !important;
+}
+
+/* Week 7 新增：用户头像和下拉菜单样式 */
+/* Week 7 Addition: User avatar and dropdown menu styles */
+.user-menu-container {
+  position: relative;
+}
+
+.user-avatar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #1d1d1f;
+}
+
+.user-avatar:hover {
+  background-color: #f5f5f7;
+  color: #ff3b30;
+}
+
+.avatar-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #ff3b30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.user-name {
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.dropdown-arrow {
+  font-size: 0.7rem;
+  transition: transform 0.2s ease;
+}
+
+.user-avatar:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.user-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  min-width: 180px;
+  padding: 0.5rem 0;
+  z-index: 1000;
+  margin-top: 0.5rem;
+  border: 1px solid #f0f0f0;
+}
+
+.dropdown-item {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  color: #1d1d1f;
+  text-decoration: none;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.dropdown-item:hover {
+  background-color: #f5f5f7;
+  color: #ff3b30;
+}
+
+.logout-btn {
+  border-top: 1px solid #f0f0f0;
+  margin-top: 0.25rem;
+  color: #ff3b30;
+}
+
+.logout-btn:hover {
+  background-color: #fff5f5;
+  color: #d70015;
+}
+
+/* 响应式设计：移动端导航栏优化 */
+/* Responsive design: Mobile navigation optimization */
+@media (max-width: 768px) {
+  .navbar-links {
+    gap: 0.8rem;
+  }
+  
+  .navbar-link {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+  
+  .create-post-btn {
+    padding: 0.5rem 1rem;
+  }
+
+  .user-avatar {
+    padding: 0.4rem 0.8rem;
+  }
+
+  .user-name {
+    display: none; /* 移动端隐藏用户名，只显示头像 */
+  }
+
+  .user-dropdown {
+    right: -1rem;
+    min-width: 160px;
+  }
+}
+
+/* Week 7: 语言切换按钮样式 / Language switch button styles */
+.language-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.language-btn:hover {
+  background-color: #f5f5f7;
+  color: #ff3b30;
+} 
