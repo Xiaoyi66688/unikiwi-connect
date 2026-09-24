@@ -30,9 +30,9 @@ The main models are:
 
 Posts support category tags, emotion tags, likes, comments and optional display-level anonymous mode.
 
-## Limitations
+## Possible Extensions
 
-This was a course project rather than a long-term maintained product. Some parts would need more work before real public use, especially:
+Potential next steps for a public-facing version include:
 
 - moderation and reporting
 - stronger privacy design for anonymous posts
@@ -40,5 +40,3 @@ This was a course project rather than a long-term maintained product. Some parts
 - email verification
 - stronger input validation
 - better deployment and monitoring
-
-I keep these notes here because they are useful discussion points for interviews, and they show what I would improve next.

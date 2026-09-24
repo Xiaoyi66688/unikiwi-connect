@@ -1,6 +1,9 @@
 # UniKiwi Connect 项目规划
 # UniKiwi Connect Project Planning
 
+This is the original planning snapshot. It includes proposed features that were
+not all implemented; the [README](../README.md) lists the delivered features.
+
 ## 项目介绍 Project Introduction
 
 ### 中文版本
@@ -25,4 +28,4 @@ Compared to existing platforms, UniKiwi Connect's main advantages are: First, it
 
 ---
 
-*项目开发中 Project in Development* 
+*Original planning document; see the README for the implemented project.*
